@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pengumpulan Tugas — EduClass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">EduClass</div>
+    <nav class="topnav">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="#" class="nav-link active">Tugas</a>
+      <a href="#" class="nav-link" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section id="content" class="page active">
+    <div class="container">
+      <h2>📝 Pengumpulan Tugas</h2>
+      <p>Daftar tugas yang aktif, tanggal deadline, dan status pengumpulan Anda.</p>
+
+      <table border="1" style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+        <thead>
+          <tr>
+            <th>Tugas</th>
+            <th>Deadline</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Proyek Akhir Web</td>
+            <td>25 Nov 2025</td>
+            <td>Belum Dikumpulkan</td>
+          </tr>
+          <tr>
+            <td>Quiz 1: HTML Dasar</td>
+            <td>10 Nov 2025</td>
+            <td>Nilai: A</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <p style="margin-top: 30px;">
+        <a href="index.html">← Kembali ke Beranda</a>
+      </p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+  <script>
+    // Pastikan halaman ini juga terlindungi
+    checkLogin();
+  </script>
+</body>
+</html>

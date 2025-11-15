@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Forum Diskusi — EduClass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">EduClass</div>
+    <nav class="topnav">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="#" class="nav-link active">Forum</a>
+      <a href="#" class="nav-link" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section id="content" class="page active">
+    <div class="container">
+      <h2>💬 Forum Diskusi</h2>
+      <p>Ajukan pertanyaan dan berdiskusi dengan sesama mahasiswa dan dosen di sini.</p>
+
+      <div class="card" style="margin-bottom: 15px; background: #f9f9f9;">
+        <h3>Topik: Error saat menggunakan fungsi fetch()</h3>
+        <p>Oleh: Mahasiswa A | 5 Komentar</p>
+      </div>
+
+      <div class="card" style="margin-bottom: 15px; background: #f9f9f9;">
+        <h3>Topik: Pertanyaan tentang Bab 3 Materi</h3>
+        <p>Oleh: Dosen Z | 2 Komentar</p>
+      </div>
+      
+      <p style="margin-top: 30px;">
+        <a href="index.html">← Kembali ke Beranda</a>
+      </p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+  <script>
+    // Pastikan halaman ini juga terlindungi
+    checkLogin();
+  </script>
+</body>
+</html>

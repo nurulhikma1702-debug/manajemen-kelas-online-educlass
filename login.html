@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — EduClass</title>
+  
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Ini adalah style khusus untuk halaman login */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1dd1a1, #10ac84);
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 380px;
+      padding: 20px; /* Tambahan untuk HP */
+      box-sizing: border-box; /* Tambahan untuk HP */
+    }
+
+    .login-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: rgba(0,0,0,0.1) 0px 10px 25px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 90px;
+      margin-bottom: 15px;
+    }
+    
+    .login-card h2 {
+      margin-top: 0;
+    }
+    
+    .subtext {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .role-buttons {
+      display: flex;
+      gap: 10px;
+      margin: 10px 0 20px;
+    }
+
+    .role-btn {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: #f0f0f0; /* Warna awal diubah */
+      color: #333; /* Warna awal diubah */
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    
+    /* Style untuk tombol role yang aktif */
+    .role-btn.active {
+      background: #10ac84;
+      color: white;
+    }
+
+    .role-btn:hover:not(.active) {
+      background: #ddd; /* Hover saat tidak aktif */
+    }
+
+    .login-card label {
+      display: block;
+      text-align: left;
+      font-weight: bold;
+      margin-bottom: 5px; /* Jarak label dan input */
+      color: #333;
+    }
+
+    .login-card input[type="email"],
+    .login-card input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px; /* Jarak antar input */
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      box-sizing: border-box; /* Penting agar padding tidak merusak lebar */
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background: #1dd1a1;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .login-btn:hover {
+      background: #10ac84;
+    }
+
+    .back-home {
+      margin-top: 20px;
+    }
+
+    .back-home a {
+      color: #10ac84;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <img src="img/logo-educlass.png" alt="Logo EduClass" class="logo">
+
+      <h2>Selamat Datang!</h2>
+      <p class="subtext">Pilih role untuk masuk ke sistem</p>
+
+      <div class="role-buttons">
+        <button id="btn-mahasiswa" class="role-btn">Mahasiswa</button>
+        <button id="btn-dosen" class="role-btn">Dosen</button>
+      </div>
+
+      <form id="loginForm">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+
+        <input type="hidden" id="role">
+
+        <button type="submit" class="login-btn">Login</button>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  
+  <script>
+    // Menambahkan logika untuk tombol 'role'
+    const btnMahasiswa = document.getElementById('btn-mahasiswa');
+    const btnDosen = document.getElementById('btn-dosen');
+    const roleInput = document.getElementById('role');
+
+    // Fungsi untuk memilih role
+    function selectRole(roleName) {
+      roleInput.value = roleName; // Set value di input tersembunyi
+      
+      if (roleName === 'mahasiswa') {
+        btnMahasiswa.classList.add('active');
+        btnDosen.classList.remove('active');
+      } else {
+        btnDosen.classList.add('active');
+        btnMahasiswa.classList.remove('active');
+      }
+    }
+
+    // Tambahkan event listener ke tombol
+    btnMahasiswa.addEventListener('click', () => selectRole('mahasiswa'));
+    btnDosen.addEventListener('click', () => selectRole('dosen'));
+
+    // Set role default saat halaman dimuat
+    selectRole('mahasiswa'); 
+  </script>
+</body>
+</html>

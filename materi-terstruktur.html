@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Materi Terstruktur — EduClass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">EduClass</div>
+    <nav class="topnav">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="#" class="nav-link active">Materi</a>
+      <a href="#" class="nav-link" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section id="content" class="page active">
+    <div class="container">
+      <h2>📚 Materi Terstruktur</h2>
+      <p>Ini adalah halaman untuk mengelola dan mengakses semua materi perkuliahan secara terorganisir.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Bab 1: Pengantar Pemrograman Web</h3>
+          <p>Dasar-dasar HTML dan CSS. (Klik untuk detail)</p>
+        </article>
+        
+        <article class="card">
+          <h3>Bab 2: Dasar-dasar JavaScript</h3>
+          <p>Variabel, fungsi, dan DOM manipulation.</p>
+        </article>
+      </div>
+
+      <p style="margin-top: 30px;">
+        <a href="index.html">← Kembali ke Beranda</a>
+      </p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+  <script>
+    // Pastikan halaman ini juga terlindungi
+    checkLogin();
+  </script>
+</body>
+</html>

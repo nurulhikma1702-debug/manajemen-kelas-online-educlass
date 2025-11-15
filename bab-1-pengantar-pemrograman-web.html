@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bab 1: Pengantar Pemrograman Web — EduClass</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Styling tambahan untuk konten materi */
+    .materi-section {
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #eee;
+    }
+    .code-block {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: monospace;
+      font-size: 14px;
+      white-space: pre-wrap;
+    }
+    .materi-section h3 {
+      color: #10ac84;
+      border-bottom: 2px solid #1dd1a1;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    .demonstrasi-css {
+      border: 1px dashed #1dd1a1;
+      padding: 20px;
+      border-radius: 10px;
+      background: #e6fff7;
+    }
+    .kotak-warna {
+      width: 100px;
+      height: 100px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      display: inline-block;
+      margin-right: 15px;
+      transition: background-color 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">EduClass</div>
+    <nav class="topnav">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="materi-terstruktur.html" class="nav-link">Materi</a>
+      <a href="#" class="nav-link active">Bab 1</a>
+      <a href="#" class="nav-link" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section id="content" class="page active">
+    <div class="container">
+      <h2>🌐 Bab 1: Pengantar Pemrograman Web</h2>
+      <p class="lead">Pemrograman Web adalah proses menciptakan, membangun, dan memelihara situs web dan aplikasi web yang dapat diakses melalui internet. Secara sederhana, ini adalah tentang mengubah kode menjadi halaman visual dan interaktif yang Anda lihat di browser.</p>
+      
+      <div class="materi-section">
+        <h3>1. HTML (HyperText Markup Language)</h3>
+        <br>
+        <p>HTML adalah bahasa standar yang digunakan untuk membuat halaman web. HTML mendefinisikan **struktur** konten, seperti judul, paragraf, daftar, dan gambar.</p>
+        <br>
+        <h4>Struktur Dasar Dokumen HTML</h4>
+        <p>Setiap dokumen HTML harus memiliki struktur dasar seperti ini:</p>
+        
+        <div class="code-block">
+&lt;!doctype html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Ini Judul&lt;/h1&gt;
+  &lt;p&gt;Ini paragraf.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </div>
+      </div>
+      
+      <div class="materi-section">
+        <h3>2. CSS (Cascading Style Sheets)</h3>
+        <br>
+        <p>CSS adalah bahasa yang digunakan untuk mendeskripsikan presentasi atau tampilan visual dari sebuah dokumen yang ditulis dalam bahasa markup (seperti HTML).
+<br>
+<br>
+Jika HTML adalah kerangka atau struktur rumah, maka CSS adalah dekorasi dan desainnya (warna cat, tata letak jendela, jenis lantai).
+<br>
+<br>
+Peran Utama CSS :
+<br>
+Gaya (Styling): Mengubah warna teks, warna latar belakang, jenis huruf (font), dan ukuran huruf.
+<br>
+<br>
+Tata Letak (Layout): Mengatur posisi elemen (kiri, kanan, tengah), menentukan lebar dan tinggi elemen, serta membuat halaman responsif agar tampak bagus di berbagai ukuran layar (desktop, tablet, atau ponsel).
+<br>
+<br>
+Efek: Membuat animasi, transisi, dan bayangan (shadow) pada elemeni dokumen HTML. CSS mengontrol warna, font, tata letak, dan bagaimana elemen ditampilkan.</p>
+<br>
+        <h4>Cara Kerja CSS</h4>
+        <p>Cara kerja CSS dapat diringkas dalam tiga langkah utama, yaitu proses yang terjadi di belakang layar saat browser menampilkan halaman web Anda: <br></p>
+        <br>
+        <p>
+1. Memilih Target (Selector) 🎯
+<br>
+<br>CSS dimulai dengan Selector (Pemilih) yang bertugas mengidentifikasi elemen HTML mana yang ingin Anda beri gaya. Ada beberapa cara untuk memilih elemen, yang paling umum adalah:
+<br>
+<br>
+<li>Berdasarkan Tag HTML: Misalnya, memilih semua paragraf menggunakan p {}.</li>
+<br>
+<li>Berdasarkan Class: Menggunakan titik (.) untuk memilih semua elemen dengan class="nama-class", contohnya: .card {}.</li>
+<br>
+<li>Berdasarkan ID: Menggunakan tanda pagar (#) untuk memilih satu elemen unik dengan id="nama-id", contohnya: #login-btn {}.</li></p>
+<br>
+<p>2. Mendeklarasikan Gaya (Declaration) ✨
+  <br>
+Setelah memilih target, Anda mendeklarasikan gaya di dalam kurung kurawal {}. Deklarasi ini terdiri dari pasangan Property (Properti) dan Value (Nilai), dipisahkan oleh titik dua (:).</p>
+<br>
+<table border="1" cellspan="0" cellpadding="20" class="table-content">
+  <tr style="background-color: #6495ED; text-align: center; font-weight: bold;">
+       <td>Komponen</td>
+       <td colspan="3">Contoh</td>
+       <td colspan="3">penjelasan</td>
+  </tr>
+
+  <tr>
+    <td>Property</td>
+    <td colspan="3">color</td>
+    <td>Apa yang ingin Anda ubah (misalnya, warna teks).</td>
+  </tr>
+
+  <tr>
+    <td>Value</td>
+    <td colspan="3">blue</td>
+    <td>Nilai yang ingin Anda terapkan (misalnya, warna biru).</td>
+  </tr>
+</table>
+<br>
+<p>Contoh aturan CSS:</p><br>
+<p>p {<br>
+  color: blue; /* Property: color, Value: blue */ <br>
+  font-size: 16px; /* Property: font-size, Value: 16px */ <br>
+}</p>
+<br>
+<p>
+  3. Proses Berjenjang (Cascading) dan Pewarisan <br>
+Inilah inti dari CSS: Cascading (Berjenjang).
+<br>
+<br>
+Ketika ada beberapa aturan CSS yang berbeda (mungkin dari file yang berbeda) mencoba memberikan gaya pada elemen HTML yang sama, browser akan memutuskan aturan mana yang harus menang berdasarkan hierarki berikut:
+<br><br>
+Spesifisitas (Specificity): Aturan yang lebih spesifik akan menimpa aturan yang kurang spesifik. (Contoh: Gaya yang didefinisikan dengan ID akan menimpa gaya yang didefinisikan dengan Class).
+<br><br>
+Urutan Kode: Jika tingkat spesifisitasnya sama, gaya yang dideklarasikan paling akhir dalam kode akan digunakan.
+<br><br>
+Pewarisan (Inheritance): Beberapa properti (seperti warna teks dan font) secara otomatis diwariskan dari elemen induk ke elemen anaknya.
+</p>

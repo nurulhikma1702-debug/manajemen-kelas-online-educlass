@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduClass — Manajemen Kelas Online</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">EduClass</div>
+
+    <nav class="topnav" aria-label="Primary">
+      <a href="#home" class="nav-link active">Beranda</a>
+      <a href="#about" class="nav-link">Tentang</a>
+      <a href="#contact" class="nav-link">Kontak</a>
+      
+      <a href="login.html" class="nav-link" id="login-logout-link">Login</a>
+      </nav>
+  </header>
+
+  <section id="home" class="page active">
+    <div class="banner">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1d3f0d9b2b1e4f9a1c7b6e9f5f3c2bda"
+           alt="Banner kelas" class="banner-img">
+
+      <div class="banner-legend">
+        <h1>Manajemen Kelas Online</h1>
+        <p class="lead">
+          Akses materi, kumpulkan tugas, dan berdiskusi — semua di satu tempat.
+        </p>
+
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="intro">
+        <h2>Tentang Aplikasi</h2>
+        <p>
+          Platform berbasis web yang membantu dosen & mahasiswa mengelola kegiatan perkuliahan secara digital.
+          Dirancang responsif, elegan, dan mudah digunakan.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Materi Terstruktur</h3>
+            <p>Upload ringkasan, link, dan berkas yang mudah diakses mahasiswa.</p>
+          </article>
+
+          <article class="card">
+            <h3>Pengumpulan Tugas</h3>
+            <p>Mahasiswa dapat mengumpulkan tugas, dosen dapat memberikan umpan balik.</p>
+          </article>
+
+          <article class="card">
+            <h3>Forum Diskusi</h3>
+            <p>Forum kelas sederhana untuk tanya jawab dan kolaborasi.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section id="about" class="page">
+    <div class="container">
+      <h2>Tentang Aplikasi</h2>
+      <p>Deskripsi lengkap ...</p>
+
+      <h3>Tujuan</h3>
+      <ul>
+        <li>Memudahkan dosen mengelola kelas</li>
+        <li>Memudahkan mahasiswa mengakses materi</li>
+        <li>Meningkatkan efektivitas komunikasi</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="page">
+    <div class="container narrow">
+      <h2>Kontak</h2>
+      <p>Hubungi tim support jika perlu bantuan.</p>
+
+      <form id="contact-form" class="card">
+        <input id="contact-name" placeholder="Nama" required>
+        <input id="contact-email" placeholder="Email" type="email" required>
+        <textarea id="contact-message" rows="5" placeholder="Pesan..." required></textarea>
+        <button class="btn" type="submit">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
